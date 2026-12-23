@@ -1,98 +1,31 @@
-CSE0001-Project
-Digital-literacy-project
+# Digital Literacy Portfolio — CSE0001
 
-The Digital Literacy Project helps individuals learn basic digital skills like computer usage, internet browsing, and online safety. It promotes responsible technology use, improves access to online services, and prepares people for education, communication, and employment in a digital world.
+A coursework portfolio documenting practical digital-literacy activities, online collaboration, professional communication, and cybersecurity awareness.
 
-Digital Literacy Project – CSE0001
+## Portfolio Contents
 
-Student Details
+| Activity | Evidence |
+|---|---|
+| Digital literacy infographic | [Task 1 report](task%201/Task%201%20Report.docx) · [Infographic](task%201/digital%20literacy%20poster.jpeg) |
+| Digital portfolio and professional presence | [Task 2 report](task%202/Task%202%20Report.docx) · [Screenshot 1](task%202/WhatsApp%20Image%202026-03-30%20at%2022.08.37.jpeg) · [Screenshot 2](task%202/WhatsApp%20Image%202026-03-30%20at%2022.08.38.jpeg) |
+| Digital platforms exploration | [Task 3 report](task%203/Task%203%20Report.pdf) |
+| Professional email and etiquette | [Task 4 report](task%204/Task%204%20Report.pdf) · [Email templates](task%204/Professional%20Email%20Templates.pdf) |
+| Cybercrime awareness case study | [Case study](task%205/Part%20A%20_%20Case%20Study.pdf) · [Task 5 report](task%205/Task%205%20Report.pdf) |
 
-Name: Aditya kumar
+The overall portfolio report is available as [Digital report](Digital%20report%20pdf.pdf).
 
-Registration Number: 25BCY10173
+## Learning Outcomes
 
-Course: B.Tech CSE (Cyber Security)
+- Understanding digital literacy and responsible online participation.
+- Building and maintaining a professional digital presence.
+- Exploring online learning and productivity platforms.
+- Communicating through clear, professional email.
+- Recognizing common cybercrime patterns and practicing safer online behavior.
 
-University: VIT Bhopal University
+## Repository Notes
 
-Course Code: CSE0001
+This repository is an evidence portfolio rather than an executable software application. The reports and supporting media are organized by task. Temporary Microsoft Office lock files and local editor artifacts should not be committed.
 
-Project Type: Digital Literacy Portfolio
+## Author
 
-Project Overview
-
-This project was completed as part of the Digital Literacy course at VIT Bhopal University. The objective was to develop practical digital skills and create a portfolio demonstrating awareness of professional online presence, communication, collaboration tools, and cybersecurity.
-
-Task Summary
-
-Task 1 – Digital Literacy Infographic Created an infographic using Canva explaining:
-
-What digital literacy is
-
-Safe internet practices
-
-Importance of professional online presence
-
-Folder: task-1-presentation/
-
-Task 2 – Digital Portfolio Set up professional profiles on:
-
-GitHub
-
-LinkedIn
-
-Kaggle
-
-Screenshots: task-2-portfolio/
-
-Task 3 – Platforms Exploration
-
-Completed a beginner coding challenge on HackerRank.
-
-Created a Google Form quiz for digital literacy awareness.
-
-Folder: task-3-platforms/
-
-Quiz Link: Digital Literacy Awareness Quiz
-
-Task 4 – Email & Etiquette Wrote 2 professional emails:
-
-Assignment extension request
-
-Internship application
-
-Folder: task-4-email-etiquette/
-
-Task 5 – Cybercrime Awareness
-
-Wrote a case study on a cybercrime (UPI fraud / phishing).
-
-Created a prevention checklist for students.
-
-Folder: task-5-cybercrime/
-
-📄 Project Report
-
-The detailed report covering all tasks, reflections, and learnings is available here: Project_Report.pdf
-
-Key Learnings
-
-Importance of maintaining a professional digital presence.
-
-Effective use of online collaboration tools.
-
-Writing professional emails with proper etiquette.
-
-Awareness of cyber threats and prevention methods.
-
-Responsible use of social media.
-
-Cyber Safety Resources
-
-National Cyber Crime Portal: [suspicious link removed]
-
-Helpline: 1930
-
-Conclusion
-
-This project helped in building essential digital skills required for academic and professional growth. It also enhanced awareness about safe and responsible digital behavior, especially within the context of Cyber Security.
+Aditya Kumar
